@@ -3,7 +3,7 @@ Lab Assignment 5 has a user’s profile with First name, Last name, Image, and A
 Image should be populated by using Camera or Gallery. 
 ![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%205/Documentation/Image%20Capture.png)
 From here it moves back to Home page where Locate me button is available.
-![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%205/Documentation/Image%20Uploaded.PNG)
+![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%205/Documentation/Image_uploaded.bmp)
 
 Up on Pressing Locate Me button the app redirects to maps with the uploaded image as marker and has location details in the text.
 ![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%205/Documentation/Image_location.bmp)
