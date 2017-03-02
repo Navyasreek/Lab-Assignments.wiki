@@ -13,6 +13,7 @@ After clicking the Roll button the next number is displayed with message rolled.
 ![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%206/Documentation/Smart%20Watch%20Dice%20App/Dice%20Rolled2.PNG)
 
 Similarly,
+
 ![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%206/Documentation/Smart%20Watch%20Dice%20App/Dice3.PNG)
 
 ![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%206/Documentation/Smart%20Watch%20Dice%20App/Dice5.PNG)
