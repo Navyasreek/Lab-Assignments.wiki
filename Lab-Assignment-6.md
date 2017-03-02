@@ -1,5 +1,12 @@
 This assignment has two tasks 
 1. To create android VR app, Cardboard app.
+In this I have done a Treasure hunt game.
+The following are the images of the same
+![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%206/Documentation/CardBoard/Game%20Image%201.png)
+![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%206/Documentation/CardBoard/Game%20Image%202.png)
+![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%206/Documentation/CardBoard/Game%20Image%203.png)
+
+![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%206/Documentation/CardBoard/Game%20Image%204.png)
 2. To create a smart watch app
 
 Here I have developed a Dice Game app on a Rectangular wearable device.
