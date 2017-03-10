@@ -27,4 +27,4 @@ In the Project we are developing a health care app which performs following
 
 ![](https://github.com/Chaitanyaperavali/iHealthCare/blob/master/documents/Increment%201/IntroPage.JPG)
 
-https://github.com/Chaitanyaperavali/iHealthCare/blob/master/documents/Increment%201/loginhome.JPG
+![](https://github.com/Chaitanyaperavali/iHealthCare/blob/master/documents/Increment%201/loginhome.JPG)
