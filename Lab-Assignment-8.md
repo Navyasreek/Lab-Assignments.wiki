@@ -4,11 +4,12 @@ The first page is main page which has two buttons Login and Register.
 
 ![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%208/Documentation/First%20Page.PNG)
 
-![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%208/Documentation/Validation.PNG)
-
 On clicking the Login button the we get redirected to the login page where e need to give username and password then login.
 
 ![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%208/Documentation/Login%20Page.PNG)
+
+![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%208/Documentation/Validation.PNG)
+
 we are then taken to home page. The browser page, here we have a search var to enter the movie name and get movie details.
 The Geo location button here gives the location.
 
