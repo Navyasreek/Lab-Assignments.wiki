@@ -33,3 +33,12 @@ A new user need to register using register button on first page and there it red
 Upon succesful registration the user logns to browsing page and gets movie details along with geo location.
 
 ![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%208/Documentation/Movie%20Info.PNG)
+
+## Y slow
+![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%208/Documentation/YSlow-Main.png)
+
+![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%208/Documentation/YSlow-Login.png)
+
+![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%208/Documentation/YSlow-Register.png)
+
+![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%208/Documentation/YSlow-MashUpScreen.png)
