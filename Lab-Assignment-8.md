@@ -15,6 +15,8 @@ The Geo location button here gives the location.
 
 ![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%208/Documentation/Cordova%20Plugin%20GeoLocation.PNG)
 
+![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%208/Documentation/Geo%20Location.png)
+
 Upon typing the movie name we get the search results as follows.
 
 ![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%208/Documentation/Search%20Results.PNG)
