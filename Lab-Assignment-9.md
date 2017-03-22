@@ -11,4 +11,4 @@ Here are the few examples how it appears.
 ![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%209/Documentation/Mash%20Up.JPG)
 
 
-![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%209/Documentation/Mash%20Up.JPG)
+![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%209/Documentation/Mashup%201.JPG)
