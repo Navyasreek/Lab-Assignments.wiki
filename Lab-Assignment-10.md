@@ -8,11 +8,16 @@ This page contains a registration form and the details entered are validated usi
 
 Login Page
 This page is used to login the user into the application. 
+
+![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%2010/Documentation/submit%20details.PNG)
 ![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%2010/Documentation/Home%20page.PNG)
 
 Home Page
 
-![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%2010/Documentation/submit%20details.PNG)
-
-
 ![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%2010/Documentation/update%20details.PNG)
+
+The user can update details using update details button. The user can delete the data by using ID.
+
+![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%2010/Documentation/successful%20deletion.png)
+
+![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%2010/Documentation/1mlabview.png)
