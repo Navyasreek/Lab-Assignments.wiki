@@ -19,5 +19,3 @@ Home Page
 The user can update details using update details button. The user can delete the data by using ID.
 
 ![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%2010/Documentation/successful%20deletion.png)
-
-![](https://github.com/Navyasreek/Lab-Assignments/blob/master/lab%20assignment%2010/Documentation/1mlabview.png)
